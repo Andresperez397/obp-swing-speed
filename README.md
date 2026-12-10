@@ -17,7 +17,7 @@
 
 The MLB check uses 118,793 balls in play from 2025 Statcast bat tracking.
 
-**Author:** Andres Perez, M.S. Kinesiology (Biomechanics). This is a companion to [obp-elbow-torque](https://github.com/Andresperez397/obp-elbow-torque), which applies the same pre-registered approach to pitching.
+**Author:** Andres Perez, M.S. Kinesiology (Biomechanics), in progress. This is a companion to [obp-elbow-torque](https://github.com/Andresperez397/obp-elbow-torque), which applies the same pre-registered approach to pitching.
 
 ![Model ladder](reports/figures/fig1_model_ladder.png)
 
